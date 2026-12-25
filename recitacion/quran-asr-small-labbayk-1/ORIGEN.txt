@@ -1,0 +1,8 @@
+Versión modificada de quran-asr-small, de Abdou (https://huggingface.co/Abdou/quran-asr-small, commit 89fa27a5), licencia MIT (ver LICENSE).
+
+Qué cambia: ajuste fino de 3 h con 9,2 h de recitación de 9 recitadores (Hafs y Warsh), con errores fabricados (palabras saltadas,
+cambiadas y repetidas), eco, ruido y cambios de tono y velocidad; el resultado se promedia al 50 % con los pesos originales.
+
+Letras falladas (original -> este): 10,8 % -> 7,9 % en 7 recitadores que no se usaron para entrenar; 3,9 % -> 2,9 % en 409 audios de
+aficionados. Mide letras, no tajweed ni vocales, y se equivoca: no sirve para dar por buena una recitación.
+Lo usa Labbayk en el propio móvil; el audio no sale de él.
