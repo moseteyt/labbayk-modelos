@@ -1,0 +1,12 @@
+Versión modificada de quran-asr-small, de Abdou (https://huggingface.co/Abdou/quran-asr-small, commit 89fa27a5), licencia MIT (ver LICENSE).
+
+Qué cambia: 165 minutos de ajuste fino en GPU (unas 3.800 horas de audio oídas, contando repeticiones) con recitaciones de Hafs y Warsh
+(everyayah.com y quranicaudio.com) y con parte de Quranic Audio Dataset, de RetaSy (aficionados; https://huggingface.co/datasets/RetaSy/quranic_audio_dataset,
+CC BY 4.0). A las recitaciones se les fabrican errores (palabras saltadas, cambiadas, repetidas), cambios de velocidad y tono, eco y ruido
+(RIRS_NOISES, Apache 2.0, y MUSAN, CC BY 4.0, de OpenSLR). El resultado se promedia: 70 % pesos nuevos, 30 % pesos originales.
+
+Letras falladas (modelo anterior -> este), en voces que no se usaron para entrenar y con ruido de móvil:
+  Hafs, 3 recitadores: 14,0 % -> 11,6 %.   Warsh, 1 recitador: 8,9 % -> 6,8 %.
+  409 audios de aficionados de RetaSy: 2,9 % -> 2,8 %.
+Mide letras, no tajweed ni vocales, y se equivoca: no sirve para dar por buena una recitación.
+Lo usa Labbayk en el propio móvil; el audio no sale de él.
