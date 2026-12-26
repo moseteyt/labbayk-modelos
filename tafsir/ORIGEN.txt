@@ -1,0 +1,12 @@
+Tafsir breve, copiado tal cual de https://quranenc.com (Encyclopedia of the Noble Quran), sin añadir, quitar ni cambiar nada.
+Bajado el 26 de diciembre de 2026 con la API pública (https://quranenc.com/en/home/api).
+
+spanish_mokhtasar  v1.0.0  Al-Mukhtasar in Interpreting the Noble Quran, en español. Edita: Tafsir Center for Quranic Studies
+french_mokhtasar   v1.0.0  Al-Mukhtasar in Interpreting the Noble Quran, en francés. Edita: Tafsir Center for Quranic Studies
+arabic_moyassar    v1.0.1  At-Tafsir Al-Muyassar. Edita: King Fahd Complex for Printing the Holy Quran, Madinah
+
+Cada archivo: {"clave", "version", "t": [6236 textos, en el orden de las aleyas de Hafs]}.
+La edición española trae vacía la explicación de 59:24; se deja vacía.
+
+Condiciones de QuranEnc para republicar: no modificar el contenido, citar al editor y la fuente (QuranEnc.com), decir la versión,
+avisar a la fuente de cualquier observación, actualizar a la última versión y no poner publicidad inapropiada al lado.
